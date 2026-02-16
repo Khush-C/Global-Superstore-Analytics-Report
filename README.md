@@ -3,7 +3,7 @@
 An end-to-end **Business Intelligence project** built using **Power BI Desktop** to analyze sales, profit, customer segments, and regional performance.
 
 ## 🚀 Overview
-This dashboard transforms raw superstore data into actionable insights through data modeling, DAX calculations, and interactive visualizations.
+This dashboard transforms raw superstore data into actionable insights through data modeling, DAX calculations, and interactive visualizations. 
 
 ## 📈 Key Highlights
 - Year-over-Year (YoY) Sales Analysis (2014–2017)
